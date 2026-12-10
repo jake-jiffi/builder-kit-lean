@@ -89,6 +89,7 @@ builder-kit doesn't repeat what another installed skill already does well. Use e
 | When | Skill | What it does here |
 |------|-------|-------------------|
 | Every piece of code you write | build-then-break | The smallest change that does the job, then a real attempt to break it. Keep the drill, skip its report after each change |
+| Designing and checking screens | design-master | Leads every screen: who uses it and the flow, its principles, its checks. It decides when Impeccable and UI UX Pro Max run, and never drops the two rows below. Without it, use them as below |
 | Checking screens | Impeccable | Critique and audit, P0 to P2 fixed, inside the brand |
 | Checking screens | UI UX Pro Max | Looks up the UX and accessibility rules. A lookup, never a designer |
 | Anything a person will read | sound-human | Last pass on the README, messages and commit text. Remove the AI giveaways only. Add no opinions or personality to project documents |
